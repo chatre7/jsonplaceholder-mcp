@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "jsonplaceholder": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/jsonplaceholder-mcp/dist/index.js"
+      ]
+    }
+  }
+}
